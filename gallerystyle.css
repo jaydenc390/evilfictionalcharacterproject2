@@ -18,7 +18,31 @@
 }
 
 .video-part {
+    border-left: 6.5px solid black;
+    border-right: 6.5px solid black;
+    border-radius: 5px;
+}
+
+.gallery-information-top {
     display: flex;
     justify-content: center;
+}
+
+video {
+    border-radius: 5px;
+}
+
+.audio-part {
     border: 5px solid black;
+    border-radius: 31px;
+    margin-top: 25px;
+}
+
+.gallery-information-bottom {
+    display: flex;
+    justify-content: center;
+}
+
+audio {
+    border-radius: 5px;
 }
